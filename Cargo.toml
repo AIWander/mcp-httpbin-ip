@@ -1,13 +1,13 @@
 [package]
-name = "${API_NAME_UNDERSCORE}"
+name = "httpbin_ip"
 version = "0.1.0"
 edition = "2021"
-description = "${API_DESCRIPTION}"
+description = "Returns origin IP â€” no params"
 license = "MIT"
-repository = "https://github.com/AIWander/mcp-${API_NAME_DASH}"
+repository = "https://github.com/AIWander/mcp-httpbin-ip"
 
 [[bin]]
-name = "${API_NAME_DASH}"
+name = "httpbin-ip"
 path = "src/main.rs"
 
 [dependencies]
